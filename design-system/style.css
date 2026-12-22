@@ -1,0 +1,96 @@
+code {
+  color: var(--sky-soft);
+  font-size: var(--size-status);
+  overflow-wrap: anywhere;
+}
+
+.label {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  margin: 32px 0 12px;
+}
+
+.samples {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(240px, 100%), 1fr));
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.samples li {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-end;
+  gap: 8px;
+  min-width: 0;
+}
+
+.swatch::before,
+.pattern::before {
+  align-self: stretch;
+  height: 64px;
+  border: 1px solid var(--edge);
+  content: "";
+}
+
+.swatch::before {
+  background: var(--sample);
+}
+
+.pattern::before {
+  background-image: var(--sample);
+}
+
+.pattern-on-ink::before {
+  background-color: var(--ink);
+}
+
+.pattern-dotted::before {
+  background-size: 6px 6px;
+}
+
+.face::before {
+  font-family: var(--sample);
+  font-size: var(--size-h2);
+  content: "Dorantula 2020";
+}
+
+.size::before {
+  font-size: var(--sample);
+  line-height: 1;
+  content: "Ag";
+}
+
+.measure::before {
+  width: var(--sample);
+  max-width: 100%;
+  height: 12px;
+  background: var(--sky);
+  content: "";
+}
+
+.curve::before,
+.duration::before {
+  width: 12px;
+  height: 12px;
+  background: var(--paper);
+  content: "";
+}
+
+.curve::before {
+  animation: slide var(--time-sway) var(--sample) infinite alternate;
+}
+
+.duration::before {
+  animation: slide var(--sample) linear infinite alternate;
+}
+
+@keyframes slide {
+  to {
+    transform: translateX(160px);
+  }
+}
