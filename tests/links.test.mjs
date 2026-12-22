@@ -13,7 +13,7 @@ function read(file) {
 
 function targetFile(page, path) {
   const file = path ? resolve(dirname(page), path) : page;
-  const isFolder = existsSync(file) && statSync(file).isDirectory();
+  const isFolder = statSync(file, { throwIfNoEntry: false })?.isDirectory();
   return isFolder ? resolve(file, "index.html") : file;
 }
 
@@ -37,5 +37,5 @@ test("every local link, stylesheet and anchor resolves", () => {
       .filter(([, problem]) => problem)
       .map(([url, problem]) => `${name}: ${url} ${problem}`);
   });
-  assert.equal(failures.length, 0, failures.join("\n"));
+  assert.deepEqual(failures, []);
 });
