@@ -41,6 +41,10 @@ code {
   background: var(--sample);
 }
 
+.swatch-on-paper::before {
+  background: linear-gradient(var(--sample), var(--sample)), var(--paper);
+}
+
 .pattern::before {
   background-image: var(--sample);
 }
@@ -87,6 +91,14 @@ code {
 
 .duration::before {
   animation: slide var(--sample) linear infinite alternate;
+}
+
+#book {
+  padding-bottom: var(--space-section);
+}
+
+#book .vol {
+  max-width: 312px;
 }
 
 @keyframes slide {
