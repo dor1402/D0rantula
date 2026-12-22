@@ -93,11 +93,16 @@ code {
   content: "";
 }
 
-.curve::before {
-  animation: slide var(--time-sway) var(--sample) infinite;
+.curve,
+.duration {
+  cursor: pointer;
 }
 
-.duration::before {
+.curve:hover::before {
+  animation: slide var(--time-cover) var(--sample) infinite;
+}
+
+.duration:hover::before {
   animation: slide var(--sample) linear infinite;
 }
 
