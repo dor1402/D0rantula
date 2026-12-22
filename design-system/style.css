@@ -24,6 +24,10 @@ code {
   margin-top: 16px;
 }
 
+.curves + .durations {
+  margin-top: 24px;
+}
+
 .samples li {
   display: flex;
   flex-direction: column;
@@ -85,24 +89,26 @@ code {
   width: calc(var(--sample) / 5);
 }
 
-.curve::before,
-.duration::before {
+.curves li::before,
+.durations li::before {
   width: 12px;
   height: 12px;
   background: var(--paper);
   content: "";
 }
 
-.curve,
-.duration {
+.curves li,
+.durations li {
   cursor: pointer;
 }
 
-.curve:hover::before {
+.curves li:hover::before,
+.curves li:focus-visible::before {
   animation: slide var(--time-cover) var(--sample) infinite;
 }
 
-.duration:hover::before {
+.durations li:hover::before,
+.durations li:focus-visible::before {
   animation: slide var(--sample) linear infinite;
 }
 
