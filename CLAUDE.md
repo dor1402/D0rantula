@@ -40,5 +40,5 @@ npm run check
 ```
 
 To add a page to the checks, add it to the `lint:html` script in `package.json` and to `pages` in
-`tests/links.test.mjs`. Add its folder to the `lint:css` and `lint:format` scripts if it has its
-own files.
+`tests/links.test.mjs`, and add the page file or its folder to the `lint:format` script. A new
+folder of style files is also added to the `lint:css` and `lint:format` scripts.
