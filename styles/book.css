@@ -1,0 +1,216 @@
+.stand {
+  position: relative;
+  flex: none;
+  width: 240px;
+  height: 372px;
+  perspective: 1500px;
+}
+
+.stand::after {
+  position: absolute;
+  right: -10%;
+  bottom: -9px;
+  left: -6%;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--shadow);
+  content: "";
+  filter: blur(7px);
+}
+
+.sway {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  transform-style: preserve-3d;
+  animation: sway var(--time-sway) ease-in-out var(--sway-delay, 0s) infinite
+    alternate;
+}
+
+@keyframes sway {
+  from {
+    transform: rotateY(-4deg);
+  }
+
+  to {
+    transform: rotateY(5deg);
+  }
+}
+
+.book {
+  position: absolute;
+  inset: 0;
+  transform-style: preserve-3d;
+  transform: rotateY(28deg);
+  transition: transform var(--time-turn) var(--ease-out);
+}
+
+.vol:hover .book {
+  transform: rotateY(-10deg);
+}
+
+.book > div {
+  position: absolute;
+  box-sizing: border-box;
+}
+
+.book .front {
+  inset: 0;
+  background: var(--night);
+  box-shadow: inset 0 0 0 1px var(--edge);
+  transform: translateZ(14px);
+  transform-style: preserve-3d;
+}
+
+.imprint {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 17px 12px;
+  color: var(--paper);
+  font-family: var(--font-text);
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+}
+
+.diamond {
+  width: 9px;
+  height: 9px;
+  border: 1.5px solid var(--paper);
+  transform: rotate(45deg);
+}
+
+.front .rule {
+  height: 1px;
+  background: var(--paper);
+  opacity: 0.55;
+}
+
+.cover-title {
+  padding: 13px 17px 0;
+  color: var(--paper);
+  font-family: var(--font-display);
+  line-height: 1;
+}
+
+.cover-title :first-child {
+  font-size: 9.5px;
+  letter-spacing: 0.14em;
+}
+
+.cover-title :last-child {
+  margin-top: 5px;
+  font-size: 25px;
+  letter-spacing: 0.01em;
+}
+
+.book .art {
+  position: absolute;
+  inset: 100px 1px 1px;
+  background: var(--ink);
+  transform-style: preserve-3d;
+}
+
+.book .art svg {
+  position: absolute;
+  top: 44px;
+  left: 11px;
+  width: 216px;
+  height: 180px;
+  fill: none;
+  stroke: var(--paper);
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transform: translateZ(1px);
+}
+
+.book .art svg.lift {
+  stroke: var(--paper-bright);
+  stroke-width: 1.9;
+  transform: translateZ(22px);
+  filter: drop-shadow(0 3px 2px var(--shadow-soft));
+}
+
+.book .back {
+  inset: 0;
+  background: var(--night);
+  transform: rotateY(180deg) translateZ(14px);
+}
+
+.book .spine {
+  top: 0;
+  left: -14px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 28px;
+  height: 100%;
+  background: var(--night);
+  box-shadow: inset 0 0 0 1px var(--edge);
+  transform: rotateY(-90deg);
+}
+
+.book .spine b {
+  display: block;
+  flex: none;
+  width: 100%;
+  height: 40px;
+  background: var(--ink);
+}
+
+.book .spine span {
+  margin-top: 14px;
+  color: var(--paper);
+  font-family: var(--font-display);
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  writing-mode: vertical-rl;
+}
+
+.book .pages {
+  top: 2px;
+  left: calc(100% - 14px);
+  width: 28px;
+  height: calc(100% - 4px);
+  background: var(--pattern-pages-side);
+  transform: rotateY(90deg);
+}
+
+.book .top {
+  top: -14px;
+  left: 1px;
+  width: calc(100% - 3px);
+  height: 28px;
+  background: var(--pattern-pages-top);
+  transform: rotateX(90deg);
+}
+
+.hop {
+  animation: hop var(--time-hop) steps(1, end) var(--delay, 0s) infinite;
+}
+
+@keyframes hop {
+  0%,
+  55% {
+    transform: translateY(0);
+  }
+
+  65% {
+    transform: translateY(-7px);
+  }
+
+  75% {
+    transform: translateY(-13px);
+  }
+
+  85% {
+    transform: translateY(-7px);
+  }
+
+  95%,
+  100% {
+    transform: translateY(0);
+  }
+}
