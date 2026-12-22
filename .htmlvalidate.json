@@ -1,6 +1,7 @@
 {
   "extends": ["html-validate:recommended", "html-validate:prettier"],
   "rules": {
+    "no-style-tag": "error",
     "no-inline-style": [
       "error",
       { "allowedProperties": ["--sway-delay", "--delay", "--sample"] }

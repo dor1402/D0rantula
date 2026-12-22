@@ -3,6 +3,7 @@
   "rules": {
     "color-no-hex": true,
     "color-named": "never",
+    "at-rule-disallowed-list": ["import"],
     "function-disallowed-list": [
       "rgb",
       "rgba",
