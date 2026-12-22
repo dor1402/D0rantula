@@ -1,0 +1,79 @@
+:root {
+  --ink: #1d38ad;
+  --night: #0b0b0e;
+  --navy: #0d1230;
+  --paper: #e8e2d2;
+  --paper-bright: #f3eee1;
+  --paper-soft: #d9d3c4;
+  --white: #fff;
+  --sky: #93abff;
+  --sky-soft: #a9b9ee;
+  --sky-line: #86a2ff;
+  --dash: #3a56d0;
+  --marker: #5f7df0;
+  --separator: #7f9bff;
+  --scrollbar: #2a4bd0;
+  --page-light: #d9d2c0;
+  --page-dark: #b9b19c;
+  --tone-dot: rgb(8 10 34 / 34%);
+  --edge: rgb(232 226 210 / 16%);
+  --shadow: rgb(0 0 0 / 70%);
+  --shadow-soft: rgb(0 0 0 / 35%);
+  --font-display:
+    "Special Gothic Expanded One", "Arial Black", "Helvetica Neue", sans-serif;
+  --font-text: "Libre Franklin", "Helvetica Neue", "Arial", sans-serif;
+  --size-name: clamp(2rem, 11vw, 10rem);
+  --size-h2: clamp(1.375rem, 2.5vw, 2.125rem);
+  --size-date: clamp(2.1rem, 4.4vw, 3.5rem);
+  --size-footer-link: clamp(1.375rem, 2.2vw, 1.75rem);
+  --size-tool: clamp(1.125rem, 1.7vw, 1.5rem);
+  --size-summary: clamp(1.125rem, 1.6vw, 1.375rem);
+  --size-role: clamp(1rem, 1.5vw, 1.3125rem);
+  --size-intro: clamp(1.0625rem, 1.45vw, 1.3125rem);
+  --size-book-title: 1.375rem;
+  --size-small-heading: 1.0625rem;
+  --size-text: 1rem;
+  --size-footnote: 0.9375rem;
+  --size-label: 0.875rem;
+  --size-status: 0.8125rem;
+  --gutter: clamp(24px, 6vw, 96px);
+  --space-masthead-top: clamp(36px, 5vw, 76px);
+  --space-masthead-bottom: clamp(32px, 4vw, 56px);
+  --space-shelf-top: clamp(36px, 4.4vw, 64px);
+  --space-path-top: clamp(96px, 11vw, 168px);
+  --space-section: clamp(80px, 9vw, 136px);
+  --space-footer-top: clamp(56px, 6vw, 92px);
+  --width-wide: 1240px;
+  --width-text: 1100px;
+  --pattern-tone: radial-gradient(
+    circle,
+    var(--tone-dot) 1.1px,
+    transparent 1.7px
+  );
+  --pattern-slits: repeating-linear-gradient(
+    90deg,
+    var(--night) 0 22px,
+    transparent 22px 36px
+  );
+  --pattern-dashes: repeating-linear-gradient(
+    90deg,
+    var(--dash) 0 10px,
+    transparent 10px 16px
+  );
+  --pattern-pages-side: repeating-linear-gradient(
+    90deg,
+    var(--page-light) 0 1.5px,
+    var(--page-dark) 1.5px 2.5px
+  );
+  --pattern-pages-top: repeating-linear-gradient(
+    180deg,
+    var(--page-light) 0 1.5px,
+    var(--page-dark) 1.5px 2.5px
+  );
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --time-quick: 0.25s;
+  --time-turn: 0.8s;
+  --time-sway: 8s;
+  --time-hop: 3.2s;
+  --time-cover: 2.4s;
+}
