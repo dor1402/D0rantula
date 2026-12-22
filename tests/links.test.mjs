@@ -1,11 +1,17 @@
 import assert from "node:assert/strict";
-import { existsSync, readFileSync, statSync } from "node:fs";
+import { existsSync, globSync, readFileSync, statSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { test } from "node:test";
 import { fileURLToPath } from "node:url";
 
 const root = fileURLToPath(new URL("..", import.meta.url));
 const pages = ["design-system/index.html"];
+const stylesheets = globSync("**/*.css", {
+  cwd: root,
+  exclude: ["node_modules/**", "static/**"],
+});
+const pageUrlPattern = /\s(?:href|src)="([^"]*)"/g;
+const styleUrlPattern = /url\(\s*(?:"([^"]*)"|'([^']*)'|([^)\s]*))\s*\)/g;
 
 function read(file) {
   return readFileSync(file, "utf8");
@@ -29,13 +35,20 @@ function brokenLink(page, url) {
   return null;
 }
 
+function findBrokenLinks(name, pattern) {
+  const file = resolve(root, name);
+  return [...read(file).matchAll(pattern)]
+    .map(([, ...quoted]) => quoted.find((url) => url !== undefined))
+    .filter((url) => !(pattern === styleUrlPattern && url.startsWith("#")))
+    .map((url) => [url, brokenLink(file, url)])
+    .filter(([, problem]) => problem)
+    .map(([url, problem]) => `${name}: ${url} ${problem}`);
+}
+
 test("every local link, stylesheet and anchor resolves", () => {
-  const failures = pages.flatMap((name) => {
-    const page = resolve(root, name);
-    return [...read(page).matchAll(/\s(?:href|src)="([^"]*)"/g)]
-      .map(([, url]) => [url, brokenLink(page, url)])
-      .filter(([, problem]) => problem)
-      .map(([url, problem]) => `${name}: ${url} ${problem}`);
-  });
+  const failures = [
+    ...pages.flatMap((name) => findBrokenLinks(name, pageUrlPattern)),
+    ...stylesheets.flatMap((name) => findBrokenLinks(name, styleUrlPattern)),
+  ];
   assert.deepEqual(failures, []);
 });
