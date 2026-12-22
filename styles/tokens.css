@@ -50,6 +50,7 @@
     var(--tone-dot) 1.1px,
     transparent 1.7px
   );
+  --tone-tile: 6px;
   --pattern-slits: repeating-linear-gradient(
     90deg,
     var(--night) 0 22px,
@@ -71,9 +72,16 @@
     var(--page-dark) 1.5px 2.5px
   );
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-sway: ease-in-out;
+  --ease-step-1: steps(1, end);
+  --ease-step-4: steps(4, end);
+  --ease-step-6: steps(6, end);
+  --ease-step-10: steps(10, end);
+  --ease-step-12: steps(12, end);
   --time-quick: 0.25s;
   --time-turn: 0.8s;
   --time-sway: 8s;
   --time-hop: 3.2s;
   --time-cover: 2.4s;
+  --time-head: 4s;
 }

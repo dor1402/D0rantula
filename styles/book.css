@@ -23,8 +23,8 @@
   inset: 0;
   z-index: 1;
   transform-style: preserve-3d;
-  animation: sway var(--time-sway) ease-in-out var(--sway-delay, 0s) infinite
-    alternate;
+  animation: sway var(--time-sway) var(--ease-sway) var(--sway-delay, 0s)
+    infinite alternate;
 }
 
 @keyframes sway {
@@ -186,7 +186,7 @@
 }
 
 .hop {
-  animation: hop var(--time-hop) steps(1, end) var(--delay, 0s) infinite;
+  animation: hop var(--time-hop) var(--ease-step-1) var(--delay, 0s) infinite;
 }
 
 @keyframes hop {

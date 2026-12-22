@@ -20,6 +20,10 @@ code {
   list-style: none;
 }
 
+.note + .samples {
+  margin-top: 16px;
+}
+
 .samples li {
   display: flex;
   flex-direction: column;
@@ -54,7 +58,7 @@ code {
 }
 
 .pattern-dotted::before {
-  background-size: 6px 6px;
+  background-size: var(--tone-tile) var(--tone-tile);
 }
 
 .face::before {
@@ -77,6 +81,10 @@ code {
   content: "";
 }
 
+.measure-fifth::before {
+  width: calc(var(--sample) / 5);
+}
+
 .curve::before,
 .duration::before {
   width: 12px;
@@ -86,11 +94,11 @@ code {
 }
 
 .curve::before {
-  animation: slide var(--time-sway) var(--sample) infinite alternate;
+  animation: slide var(--time-sway) var(--sample) infinite;
 }
 
 .duration::before {
-  animation: slide var(--sample) linear infinite alternate;
+  animation: slide var(--sample) linear infinite;
 }
 
 #book {
@@ -102,7 +110,7 @@ code {
 }
 
 @keyframes slide {
-  to {
+  50% {
     transform: translateX(160px);
   }
 }

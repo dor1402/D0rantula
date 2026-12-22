@@ -1,6 +1,6 @@
 .tone {
   background-image: var(--pattern-tone);
-  background-size: 6px 6px;
+  background-size: var(--tone-tile) var(--tone-tile);
 }
 
 .slits {
