@@ -1,0 +1,69 @@
+html {
+  scrollbar-color: var(--scrollbar) var(--night);
+}
+
+body {
+  margin: 0;
+  overflow-x: clip;
+  background: var(--night);
+  color: var(--paper);
+  font-family: var(--font-text);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--paper);
+  color: var(--night);
+}
+
+a {
+  color: var(--sky);
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 0.26em;
+  transition:
+    color var(--time-quick) var(--ease-out),
+    text-underline-offset var(--time-quick) var(--ease-out),
+    background-color var(--time-quick) var(--ease-out);
+}
+
+a:hover {
+  color: var(--white);
+  text-underline-offset: 0.4em;
+}
+
+a:focus-visible {
+  outline: 2px solid var(--paper);
+  outline-offset: 5px;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+h2 {
+  color: var(--paper-bright);
+  font-family: var(--font-display);
+  font-size: var(--size-h2);
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
