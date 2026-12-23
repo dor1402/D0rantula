@@ -48,15 +48,6 @@
   text-transform: uppercase;
 }
 
-.intro {
-  flex: 1 1 320px;
-  max-width: 46ch;
-  color: var(--paper-bright);
-  font-size: var(--size-intro);
-  line-height: 1.45;
-  text-wrap: balance;
-}
-
 .button {
   display: inline-flex;
   align-items: center;
@@ -105,20 +96,6 @@
 
 .wrap > h2 {
   margin-bottom: 44px;
-}
-
-.section-head {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 6px 32px;
-}
-
-.note {
-  color: var(--paper-soft);
-  font-size: var(--size-small-heading);
-  line-height: 1.55;
 }
 
 .shelf {
@@ -210,34 +187,6 @@
   font-size: var(--size-summary);
   line-height: 1.4;
   text-wrap: balance;
-}
-
-.facts {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  max-width: 62ch;
-  margin: 16px 0 0;
-  padding: 0;
-  color: var(--paper-soft);
-  font-size: var(--size-text);
-  line-height: 1.5;
-  list-style: none;
-}
-
-.facts li {
-  position: relative;
-  padding-left: 20px;
-}
-
-.facts li::before {
-  position: absolute;
-  top: 0.55em;
-  left: 0;
-  width: 7px;
-  height: 7px;
-  background: var(--marker);
-  content: "";
 }
 
 .tools {
