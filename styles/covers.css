@@ -23,16 +23,16 @@
   }
 }
 
-.book .cover-signal {
+.book .cover-telemetry {
   background: var(--paper);
 }
 
-.book .cover-signal svg {
+.book .cover-telemetry svg {
   stroke: var(--night);
   stroke-width: 1.9;
 }
 
-.book .cover-signal svg.lift {
+.book .cover-telemetry svg.lift {
   fill: var(--night);
   stroke: none;
 }
@@ -91,7 +91,7 @@
   }
 }
 
-.book .cover-twin {
+.book .cover-world {
   background: var(--night);
 }
 
