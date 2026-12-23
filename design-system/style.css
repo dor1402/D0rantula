@@ -11,6 +11,12 @@ code {
   margin: 32px 0 12px;
 }
 
+.note {
+  color: var(--paper-soft);
+  font-size: var(--size-small-heading);
+  line-height: 1.55;
+}
+
 .samples {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(min(240px, 100%), 1fr));
@@ -114,6 +120,10 @@ code {
 
 #book {
   padding-bottom: var(--space-section);
+}
+
+#book .note {
+  margin-top: 12px;
 }
 
 #book .vol {

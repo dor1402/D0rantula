@@ -5,10 +5,10 @@ import { test } from "node:test";
 import { fileURLToPath } from "node:url";
 
 const root = fileURLToPath(new URL("..", import.meta.url));
-const pages = ["design-system/index.html"];
+const pages = ["index.html", "design-system/index.html"];
 const stylesheets = globSync("**/*.css", {
   cwd: root,
-  exclude: ["node_modules/**", "static/**"],
+  exclude: ["node_modules/**"],
 });
 const pageUrlPattern = /\s(?:href|src)="([^"]*)"/g;
 const styleUrlPattern = /url\(\s*(?:"([^"]*)"|'([^']*)'|([^)\s]*))\s*\)/g;

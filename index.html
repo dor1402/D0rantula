@@ -1,1 +1,322 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"/><link rel="icon" href="/D0rantula/favicon.ico"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="theme-color" content="#000000"/><meta name="description" content="Web site created using create-react-app"/><link rel="apple-touch-icon" href="/D0rantula/logo192.png"/><link rel="manifest" href="/D0rantula/manifest.json"/><title>React App</title><script defer="defer" src="/D0rantula/static/js/main.c0f07a9b.js"></script><link href="/D0rantula/static/css/main.661ac1df.css" rel="stylesheet"></head><body><noscript>You need to enable JavaScript to run this app.</noscript><div id="root"></div></body></html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dorantula: portfolio</title>
+    <meta name="description" content="Dorantula is Dor Dvir-Raviv, a software engineer in Tel Aviv." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Dorantula: portfolio" />
+    <meta property="og:description" content="Dorantula is Dor Dvir-Raviv, a software engineer in Tel Aviv." />
+    <meta name="twitter:card" content="summary" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700&family=Special+Gothic+Expanded+One&display=swap"
+    />
+    <link rel="stylesheet" href="styles/tokens.css" />
+    <link rel="stylesheet" href="styles/base.css" />
+    <link rel="stylesheet" href="styles/components.css" />
+    <link rel="stylesheet" href="styles/book.css" />
+    <link rel="stylesheet" href="styles/covers.css" />
+  </head>
+  <body>
+    <header class="masthead tone">
+      <div class="masthead-body">
+        <h1 class="name">DORANTULA</h1>
+        <div class="rule" aria-hidden="true"></div>
+        <div class="masthead-row">
+          <p class="role">Co-founder, CTO</p>
+          <a class="button" href="#contact">Say hello</a>
+        </div>
+      </div>
+      <div class="slits" aria-hidden="true"></div>
+    </header>
+
+    <main>
+      <section class="section section-shelf" id="shelf">
+        <div class="wrap-wide">
+          <h2>On the shelf</h2>
+          <div class="shelf">
+            <article class="vol">
+              <div class="ledge">
+                <div
+                  class="stand"
+                  role="img"
+                  aria-label="A paperback titled The Factory. On its cover, a box, a plug and a puzzle piece hop along a production line"
+                >
+                  <div class="sway">
+                    <div class="book">
+                      <div class="back"></div>
+                      <div class="pages"></div>
+                      <div class="top"></div>
+                      <div class="spine"><b></b><span>FACTORY</span></div>
+                      <div class="front">
+                        <div class="imprint">DORANTULA<i class="diamond"></i></div>
+                        <div class="rule"></div>
+                        <div class="cover-title">
+                          <div>THE</div>
+                          <div>FACTORY</div>
+                        </div>
+                        <div class="art">
+                          <svg viewBox="0 0 120 100" aria-hidden="true">
+                            <path d="M8 78H112" />
+                            <path d="M14 26H106" stroke-dasharray="1.5 5" />
+                            <path d="M8 84H112" stroke-width="5" stroke-dasharray="1.4 8.6" opacity=".7" />
+                          </svg>
+                          <svg class="lift" viewBox="0 0 120 100" aria-hidden="true">
+                            <g class="hop">
+                              <rect x="16" y="48" width="26" height="26" />
+                              <path d="M16 58H42M29 48V58" />
+                            </g>
+                            <g class="hop" style="--delay: -1.1s">
+                              <rect x="47" y="54" width="26" height="20" rx="4" />
+                              <path d="M55 54V43M65 54V43" />
+                            </g>
+                            <g class="hop" style="--delay: -2.2s"><path d="M80 74V52H90a4 4 0 1 1 8 0H106V74Z" /></g>
+                          </svg>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="vol-text">
+                <h3 class="vol-title">The Factory</h3>
+                <p>A marketplace of skills and plugins, and the factory that builds my own software.</p>
+                <p class="status">In daily use · Repository to follow</p>
+              </div>
+            </article>
+            <article class="vol">
+              <div class="ledge">
+                <div
+                  class="stand"
+                  role="img"
+                  aria-label="A paperback titled The Harness. On its cover, five streams of pulses run into a harness that feeds one model"
+                >
+                  <div class="sway" style="--sway-delay: -3s">
+                    <div class="book">
+                      <div class="back"></div>
+                      <div class="pages"></div>
+                      <div class="top"></div>
+                      <div class="spine"><b></b><span>HARNESS</span></div>
+                      <div class="front">
+                        <div class="imprint">DORANTULA<i class="diamond"></i></div>
+                        <div class="rule"></div>
+                        <div class="cover-title">
+                          <div>THE</div>
+                          <div>HARNESS</div>
+                        </div>
+                        <div class="art cover-harness">
+                          <svg viewBox="0 0 120 100" aria-hidden="true">
+                            <path d="M8 22C34 22 40 42 60 42" />
+                            <path d="M8 36C32 36 42 46 60 46" />
+                            <path d="M8 50H60" />
+                            <path d="M8 64C32 64 42 54 60 54" />
+                            <path d="M8 78C34 78 40 58 60 58" />
+                            <rect x="56" y="36" width="10" height="28" rx="2" />
+                            <path d="M66 50H98" stroke-width="5" />
+                            <rect x="98" y="36" width="14" height="28" rx="2" />
+                            <path d="M105 43v0M105 50v0M105 57v0" stroke-width="3.2" />
+                          </svg>
+                          <svg class="lift" viewBox="0 0 120 100" aria-hidden="true">
+                            <path class="pulse" pathLength="100" d="M8 22C34 22 40 42 60 42" style="--delay: -0.2s" />
+                            <path class="pulse" pathLength="100" d="M8 36C32 36 42 46 60 46" style="--delay: -0.7s" />
+                            <path class="pulse" pathLength="100" d="M8 50H60" style="--delay: -1.2s" />
+                            <path class="pulse" pathLength="100" d="M8 64C32 64 42 54 60 54" style="--delay: -1.7s" />
+                            <path class="pulse" pathLength="100" d="M8 78C34 78 40 58 60 58" style="--delay: -2.1s" />
+                          </svg>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="vol-text">
+                <h3 class="vol-title">The Harness</h3>
+                <p>An agent harness, built to understand how one works.</p>
+                <p class="status">In progress · Repository to follow</p>
+              </div>
+            </article>
+            <article class="vol">
+              <div class="ledge">
+                <div
+                  class="stand"
+                  role="img"
+                  aria-label="A paperback titled The Signal. On its cover, log lines, a moving trace and bars that grow and shrink"
+                >
+                  <div class="sway" style="--sway-delay: -6s">
+                    <div class="book">
+                      <div class="back"></div>
+                      <div class="pages"></div>
+                      <div class="top"></div>
+                      <div class="spine"><b></b><span>SIGNAL</span></div>
+                      <div class="front">
+                        <div class="imprint">DORANTULA<i class="diamond"></i></div>
+                        <div class="rule"></div>
+                        <div class="cover-title">
+                          <div>THE</div>
+                          <div>SIGNAL</div>
+                        </div>
+                        <div class="art cover-signal">
+                          <svg viewBox="0 0 120 100" aria-hidden="true">
+                            <path d="M10 16h58" />
+                            <path class="highlight" d="M10 24h82" />
+                            <path d="M10 32h46" />
+                            <path
+                              class="wave"
+                              d="M10 56l10-8 10 6 10-14 10 12 10-6 10 10 10-12 10 8 10-4 10 6 10-8 10 6 10-4"
+                            />
+                          </svg>
+                          <svg class="lift" viewBox="0 0 120 100" aria-hidden="true">
+                            <rect class="bar" x="10" y="68" width="40" height="5" />
+                            <rect class="bar" x="28" y="76" width="52" height="5" style="--delay: -0.4s" />
+                            <rect class="bar" x="52" y="84" width="38" height="5" style="--delay: -0.8s" />
+                            <rect class="bar" x="70" y="92" width="34" height="5" style="--delay: -1.2s" />
+                          </svg>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="vol-text">
+                <h3 class="vol-title">The Signal</h3>
+                <p>
+                  Optimizes the telemetry a company keeps: logs, metrics and traces, across Grafana, Datadog, Coralogix
+                  and more.
+                </p>
+                <p class="status">In progress · Repository to follow</p>
+              </div>
+            </article>
+            <article class="vol">
+              <div class="ledge">
+                <div
+                  class="stand"
+                  role="img"
+                  aria-label="A paperback titled The Twin. On its cover, a solid cube linked to its dotted twin above a timeline with a moving marker"
+                >
+                  <div class="sway" style="--sway-delay: -1.5s">
+                    <div class="book">
+                      <div class="back"></div>
+                      <div class="pages"></div>
+                      <div class="top"></div>
+                      <div class="spine"><b></b><span>TWIN</span></div>
+                      <div class="front">
+                        <div class="imprint">DORANTULA<i class="diamond"></i></div>
+                        <div class="rule"></div>
+                        <div class="cover-title">
+                          <div>THE</div>
+                          <div>TWIN</div>
+                        </div>
+                        <div class="art cover-twin">
+                          <svg viewBox="0 0 120 100" aria-hidden="true">
+                            <path d="M50 32H70" stroke-dasharray="2 4" />
+                            <path d="M10 84H110" />
+                            <path d="M10 84H110" stroke-width="9" stroke-dasharray="1.4 8.6" opacity=".7" />
+                            <g class="playhead">
+                              <path d="M10 68V96" />
+                              <path d="M5 68h10l-5 7z" />
+                            </g>
+                          </svg>
+                          <svg class="lift" viewBox="0 0 120 100" aria-hidden="true">
+                            <path d="M32 14L48 23V41L32 50L16 41V23ZM16 23L32 32L48 23M32 32V50" class="solid" />
+                            <path
+                              transform="translate(56 0)"
+                              d="M32 14L48 23V41L32 50L16 41V23ZM16 23L32 32L48 23M32 32V50"
+                              stroke-dasharray="3 3"
+                            />
+                          </svg>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="vol-text">
+                <h3 class="vol-title">The Twin</h3>
+                <p>
+                  A fake world that holds together. Digital twins for training models and grading agents: one image, a
+                  moving timeline, a deterministic verdict.
+                </p>
+                <p class="status">In progress · Repository to follow</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-path" id="path">
+        <div class="wrap">
+          <h2>How I got here</h2>
+          <div class="row">
+            <div class="row-date">2020</div>
+            <div>
+              <h3 class="row-place">Elite intelligence unit</h3>
+              <p class="row-summary">Software engineer</p>
+            </div>
+          </div>
+          <div class="row">
+            <div class="row-date">2024</div>
+            <div>
+              <h3 class="row-place">Elite intelligence unit</h3>
+              <p class="row-summary">Team lead</p>
+            </div>
+          </div>
+          <div class="row">
+            <div class="row-date">2025</div>
+            <div>
+              <h3 class="row-place">monday.com</h3>
+              <p class="row-summary">Software engineer</p>
+            </div>
+          </div>
+          <div class="row">
+            <div class="row-date">Now</div>
+            <div>
+              <h3 class="row-place">Stealth startup</h3>
+              <p class="row-summary">Co-founder, CTO</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-night" id="tools">
+        <div class="wrap">
+          <h2>Tools of the trade</h2>
+          <dl class="tools">
+            <dt>Build</dt>
+            <dd><span>TypeScript</span><span>Python</span><span>React</span></dd>
+            <dt>Systems</dt>
+            <dd><span>Distributed systems</span><span>On prem</span><span>Cloud</span></dd>
+            <dt>Communication</dt>
+            <dd><span>REST</span><span>GQL</span><span>SQS</span><span>RabbitMQ</span></dd>
+            <dt>Data</dt>
+            <dd><span>PostgreSQL</span><span>Redis</span><span>S3</span><span>InfluxDB</span></dd>
+            <dt>Agents</dt>
+            <dd>
+              <span>MCP</span><span>Evals</span><span>Agentic workflows</span><span>LangChain</span
+              ><span>LangSmith</span>
+            </dd>
+            <dt>Observe</dt>
+            <dd><span>Grafana</span><span>Prometheus</span></dd>
+          </dl>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer tone" id="contact">
+      <div class="slits" aria-hidden="true"></div>
+      <div class="wrap-wide footer-body">
+        <h2>Contact</h2>
+        <div class="footer-links">
+          <a href="https://linkedin.com/in/dor-dvir-raviv">LinkedIn</a>
+          <a href="https://github.com/dor1402">GitHub</a>
+        </div>
+        <div class="rule" aria-hidden="true"></div>
+        <p class="footnote">Dorantula is Dor Dvir-Raviv. Tel Aviv.</p>
+      </div>
+    </footer>
+  </body>
+</html>

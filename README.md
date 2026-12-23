@@ -1,7 +1,7 @@
 # Dorantula site
 
 The source of the Dorantula portfolio site: plain HTML and CSS, with no build step. The design
-system page, [design-system/](design-system/index.html), shows every token and component.
+system page, [design-system/](design-system/index.html), shows the tokens and components.
 
 ## View it locally
 
@@ -9,7 +9,8 @@ system page, [design-system/](design-system/index.html), shows every token and c
 python3 -m http.server
 ```
 
-Then open <http://localhost:8000/design-system/>.
+Then open <http://localhost:8000/> for the site, or <http://localhost:8000/design-system/> for the
+design system.
 
 ## Checks
 

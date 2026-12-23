@@ -10,7 +10,6 @@
   --sky-soft: #a9b9ee;
   --sky-line: #86a2ff;
   --dash: #3a56d0;
-  --marker: #5f7df0;
   --separator: #7f9bff;
   --scrollbar: #2a4bd0;
   --page-light: #d9d2c0;
@@ -29,7 +28,6 @@
   --size-tool: clamp(1.125rem, 1.7vw, 1.5rem);
   --size-summary: clamp(1.125rem, 1.6vw, 1.375rem);
   --size-role: clamp(1rem, 1.5vw, 1.3125rem);
-  --size-intro: clamp(1.0625rem, 1.45vw, 1.3125rem);
   --size-book-title: 1.375rem;
   --size-small-heading: 1.0625rem;
   --size-text: 1rem;
