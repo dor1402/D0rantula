@@ -7,20 +7,21 @@ it: [README.md](README.md). This file holds the rules for changing it.
 
 | Path                    | Holds                                                                           |
 | ----------------------- | ------------------------------------------------------------------------------- |
+| `index.html`            | The site                                                                        |
+| `favicon.svg`           | The browser tab icon                                                            |
 | `styles/tokens.css`     | Every color, font, type size, section spacing, line pattern and motion curve    |
 | `styles/base.css`       | The page, links, focus, headings, smooth scroll and reduced motion              |
 | `styles/components.css` | The page layout and the components                                              |
 | `styles/book.css`       | The paperback and the fixed pixel measures inside its drawing                   |
+| `styles/covers.css`     | Color and motion of the Harness, Signal and Twin covers                         |
 | `design-system/`        | Every token and component, shown by name. `style.css` only lays out the samples |
 | `tests/`                | Checks over the pages: links and tokens                                         |
-
-The root `index.html`, `static/`, the icons, the manifests and `robots.txt` are the old site.
-It is still live. Do not edit them.
 
 ## Rules
 
 1. Pages are plain HTML and CSS: no JavaScript, no framework, no build step.
-2. Raw colors go only in `styles/tokens.css`. Other files use its tokens.
+2. Raw colors go only in `styles/tokens.css`. Other files use its tokens. `favicon.svg`
+   repeats two token colors, because an icon cannot read tokens.
 3. A new token is also shown on `design-system/`.
 4. Component styles live in `styles/`, not in a page. An inline style only sets `--delay`,
    `--sway-delay` or `--sample`.
