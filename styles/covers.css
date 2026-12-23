@@ -1,0 +1,121 @@
+.book .cover-harness {
+  background: var(--night);
+}
+
+.book .cover-harness svg.lift {
+  stroke: var(--sky-line);
+  stroke-width: 3.4;
+}
+
+.book .cover-harness rect:first-of-type {
+  fill: var(--night);
+}
+
+.pulse {
+  stroke-dasharray: 5 95;
+  animation: pulse var(--time-cover) var(--ease-step-12) var(--delay, 0s)
+    infinite;
+}
+
+@keyframes pulse {
+  to {
+    stroke-dashoffset: -100;
+  }
+}
+
+.book .cover-signal {
+  background: var(--paper);
+}
+
+.book .cover-signal svg {
+  stroke: var(--night);
+  stroke-width: 1.9;
+}
+
+.book .cover-signal svg.lift {
+  fill: var(--night);
+  stroke: none;
+}
+
+.wave {
+  animation: shift var(--time-cover) var(--ease-step-4) var(--delay, 0s)
+    infinite;
+}
+
+@keyframes shift {
+  0% {
+    transform: translateX(0);
+  }
+
+  50% {
+    transform: translateX(-10px);
+  }
+
+  100% {
+    transform: translateX(-20px);
+  }
+}
+
+.highlight {
+  animation: flash var(--time-cover) var(--ease-step-1) var(--delay, 0s)
+    infinite;
+}
+
+@keyframes flash {
+  0%,
+  60% {
+    stroke: var(--night);
+  }
+
+  70%,
+  100% {
+    stroke: var(--ink);
+    stroke-width: 3;
+  }
+}
+
+.bar {
+  transform-box: fill-box;
+  transform-origin: left center;
+  animation: grow var(--time-cover) var(--ease-step-6) var(--delay, 0s) infinite
+    alternate;
+}
+
+@keyframes grow {
+  from {
+    transform: scaleX(0.2);
+  }
+
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.book .cover-twin {
+  background: var(--night);
+}
+
+.solid {
+  fill: var(--ink);
+}
+
+.playhead {
+  animation: playhead var(--time-head) var(--ease-step-10) var(--delay, 0s)
+    infinite;
+}
+
+.playhead path:first-child {
+  stroke: var(--sky-line);
+  stroke-width: 2.6;
+}
+
+.playhead path:last-child {
+  fill: var(--sky-line);
+  stroke: none;
+}
+
+@keyframes playhead {
+  to {
+    transform: translateX(92px);
+  }
+}
