@@ -5,17 +5,17 @@ it: [README.md](README.md). This file holds the rules for changing it.
 
 ## Layout
 
-| Path                    | Holds                                                                                  |
-| ----------------------- | -------------------------------------------------------------------------------------- |
-| `index.html`            | The site                                                                               |
-| `favicon.svg`           | The browser tab icon                                                                   |
-| `styles/tokens.css`     | Every color, font, type size, section spacing, line pattern and motion curve           |
-| `styles/base.css`       | The page, links, focus, headings, smooth scroll and reduced motion                     |
-| `styles/components.css` | The page layout and the components                                                     |
-| `styles/book.css`       | The paperback and the fixed pixel measures inside its drawing                          |
-| `styles/covers.css`     | Color and motion of the Harness, Signal and Twin covers, seen on the site itself       |
-| `design-system/`        | Every token and component but those covers, by name. `style.css` styles that page only |
-| `tests/`                | Checks over the pages: links and tokens                                                |
+| Path                    | Holds                                                                                                     |
+| ----------------------- | --------------------------------------------------------------------------------------------------------- |
+| `index.html`            | The site                                                                                                  |
+| `favicon.svg`           | The browser tab icon                                                                                      |
+| `styles/tokens.css`     | Every color, font, type size, section spacing, line pattern and motion curve                              |
+| `styles/base.css`       | The page, links, focus, headings, smooth scroll and reduced motion                                        |
+| `styles/components.css` | The page layout and the components                                                                        |
+| `styles/book.css`       | The paperback and the fixed pixel measures inside its drawing                                             |
+| `styles/covers.css`     | Color and motion of the Harness, Telemetry Optimization and Digital World covers, seen on the site itself |
+| `design-system/`        | Every token and component but those covers, by name. `style.css` styles that page only                    |
+| `tests/`                | Checks over the pages: links and tokens                                                                   |
 
 ## Rules
 
