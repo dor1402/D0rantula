@@ -16,6 +16,7 @@ it: [README.md](README.md). This file holds the rules for changing it.
 | `styles/covers.css`     | Color and motion of the Harness, Telemetry Optimization and Digital World covers, seen on the site itself |
 | `design-system/`        | Every token and component but those covers, by name. `style.css` styles that page only                    |
 | `tests/`                | Checks over the pages: links and tokens                                                                   |
+| `docs/decisions/`       | Design decisions, with the reason for each. Read them before you change the site                          |
 
 ## Rules
 
