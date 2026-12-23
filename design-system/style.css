@@ -122,6 +122,10 @@ code {
   padding-bottom: var(--space-section);
 }
 
+#book .note {
+  margin-top: 12px;
+}
+
 #book .vol {
   max-width: 312px;
 }
