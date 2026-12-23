@@ -1,7 +1,7 @@
 # Dorantula site
 
 The source of the Dorantula portfolio site: plain HTML and CSS, with no build step. The design
-system page, [design-system/](design-system/index.html), shows every token and component.
+system page, [design-system/](design-system/index.html), shows the tokens and components.
 
 ## View it locally
 
